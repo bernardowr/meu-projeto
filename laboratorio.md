@@ -2,8 +2,8 @@
 # Disciplina: Tópicos Avançados em Programação Web
 # Professor: Rafael de Moura Speroni
 
-#Atividade de Aprendizagem (AD2)
-#Bernardo Werner da Rocha1
+# Atividade de Aprendizagem (AD2)
+# Bernardo Werner da Rocha1
 ---
 
 ##  Prints das Telas
